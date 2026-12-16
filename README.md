@@ -118,3 +118,7 @@ Tests run against a local mock hub and verify the EIP-3009 signature by recoveri
 ## License
 
 Apache-2.0. Copyright 2026 WritersLogic.
+
+## Contributing
+
+[See the contribution guidelines.](CONTRIBUTING.md)
